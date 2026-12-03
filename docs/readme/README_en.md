@@ -1,4 +1,4 @@
-# HybridPods
+# ClosurePods
 
 **One LSPosed module that drives both MOONDROP and OPPO earbuds**
 
@@ -15,7 +15,7 @@ English | [简体中文](../README.md) | [繁體中文](README_zh-TW.md)
 
 The HyperPods family (HyperDrop / PuddingPods / OppoPods) has always run on two separate tracks: the MOONDROP
 track speaks Qualcomm GAIA, the OPPO track speaks OPOv1. Each had its own module, and installing both meant they
-fought over the control channel. HybridPods folds the two tracks into one module: **whichever brand you plug in,
+fought over the control channel. ClosurePods folds the two tracks into one module: **whichever brand you plug in,
 its protocol takes over**, with a single UI and a single set of system integrations.
 
 Both protocol implementations are kept as they were, not rewritten for the sake of "unification":
