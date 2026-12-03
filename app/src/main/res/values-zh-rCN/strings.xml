@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">HybridPods</string>
+    <string name="app_name">ClosurePods</string>
     <string name="app_subtitle">为 HyperOS 提供水月雨与 OPPO 耳机控制</string>
     <string name="pod_info">耳机信息</string>
-    <string name="about">关于 HybridPods</string>
+    <string name="about">关于 ClosurePods</string>
     <string name="settings">设置</string>
     <string name="module">模块</string>
     <string name="earphones">耳机</string>

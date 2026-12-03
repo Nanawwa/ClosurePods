@@ -14,7 +14,7 @@
 ## 这是什么
 
 HyperPods 系（HyperDrop / PuddingPods / OppoPods）一直分成两条线：水月雨那条走 Qualcomm GAIA，
-OPPO 那条走 OPOv1，各做一个模块，装了两个就会互相抢控制通道。HybridPods 把两条线并进同一个
+OPPO 那条走 OPOv1，各做一个模块，装了两个就会互相抢控制通道。ClosurePods 把两条线并进同一个
 模块：**插入哪家的耳机，就用哪家的协议**，界面和系统集成只有一套。
 
 两边的协议实现都保留了各自的原样，没有为了"统一"而改写：

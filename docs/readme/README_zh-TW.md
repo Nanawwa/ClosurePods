@@ -1,4 +1,4 @@
-# HybridPods
+# ClosurePods
 
 **一個 LSPosed 模組，同時驅動水月雨（MOONDROP）與 OPPO 兩家的耳機**
 
@@ -14,7 +14,7 @@
 ## 這是什麼
 
 HyperPods 系（HyperDrop / PuddingPods / OppoPods）一直分成兩條線：水月雨那條走 Qualcomm GAIA，
-OPPO 那條走 OPOv1，各做一個模組，裝了兩個就會互相搶控制通道。HybridPods 把兩條線併進同一個
+OPPO 那條走 OPOv1，各做一個模組，裝了兩個就會互相搶控制通道。ClosurePods 把兩條線併進同一個
 模組：**插入哪家的耳機，就用哪家的協定**，介面與系統整合只有一套。
 
 兩邊的協定實作都保留了各自的原樣，沒有為了「統一」而改寫：
